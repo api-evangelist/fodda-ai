@@ -72,7 +72,7 @@ Fodda is the agent-native research layer built by PSFK, the trend-intelligence p
 
 Everything profiled for Fodda (PSFK) is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/fodda-ai/](https://apis.io/providers/fodda-ai/)** — or go straight to one of the APIs or properties below.
 
-### APIs (20)
+### APIs (24)
 
 - [Fodda MCP Server](https://apis.io/apis/fodda-ai/fodda-mcp-server/) — Hosted Model Context Protocol server at mcp.fodda.ai exposing 53 tools (tools-manifest.json, v1.46.79) over streamable-http (/mcp), SSE (/sse), a curated…
 - [Fodda Research Agent (A2A)](https://apis.io/apis/fodda-ai/fodda-research-agent-a2a/) — Agent-to-Agent endpoint at mcp.fodda.ai/a2a (JSONRPC, A2A protocolVersion 0.3.0) discovered from https://www.fodda.ai/.well-known/agent-card.json, declaring…
@@ -82,8 +82,6 @@ Everything profiled for Fodda (PSFK) is published on APIs.io rather than in this
 - [Fodda (PSFK) Brand Intelligence API](https://apis.io/apis/fodda-ai/fodda-ai-brand-intelligence-api/) — The Brand Intelligence API from Fodda (PSFK) — 1 operation(s) for brand intelligence.
 - [Fodda (PSFK) Context API](https://apis.io/apis/fodda-ai/fodda-ai-context-api/) — The Context API from Fodda (PSFK) — 1 operation(s) for context.
 - [Fodda (PSFK) Copilot API](https://apis.io/apis/fodda-ai/fodda-ai-copilot-api/) — The Copilot API from Fodda (PSFK) — 3 operation(s) for copilot.
-- [Fodda (PSFK) Graph Slice API](https://apis.io/apis/fodda-ai/fodda-ai-graph-slice-api/) — The Graph Slice API from Fodda (PSFK) — 2 operation(s) for graph slice.
-- [Fodda (PSFK) Graphs API](https://apis.io/apis/fodda-ai/fodda-ai-graphs-api/) — The Graphs API from Fodda (PSFK) — 18 operation(s) for graphs.
 - [Fodda (PSFK) Health API](https://apis.io/apis/fodda-ai/fodda-ai-health-api/) — The Health API from Fodda (PSFK) — 1 operation(s) for health.
 - [Fodda (PSFK) Log API](https://apis.io/apis/fodda-ai/fodda-ai-log-api/) — The Log API from Fodda (PSFK) — 1 operation(s) for log.
 - [Fodda (PSFK) Offerings API](https://apis.io/apis/fodda-ai/fodda-ai-offerings-api/) — The Offerings API from Fodda (PSFK) — 1 operation(s) for offerings.
@@ -94,6 +92,12 @@ Everything profiled for Fodda (PSFK) is published on APIs.io rather than in this
 - [Fodda (PSFK) Spt API](https://apis.io/apis/fodda-ai/fodda-ai-spt-api/) — The Spt API from Fodda (PSFK) — 1 operation(s) for spt.
 - [Fodda (PSFK) Supplemental API](https://apis.io/apis/fodda-ai/fodda-ai-supplemental-api/) — The Supplemental API from Fodda (PSFK) — 110 operation(s) for supplemental.
 - [Fodda (PSFK) User API](https://apis.io/apis/fodda-ai/fodda-ai-user-api/) — The User API from Fodda (PSFK) — 5 operation(s) for user.
+- [Fodda (PSFK) Human Agents API](https://apis.io/apis/fodda-ai/fodda-ai-human-agents-api/) — The Human Agents API from Fodda (PSFK), for human agents.
+- [Fodda (PSFK) Catalog.okf API](https://apis.io/apis/fodda-ai/fodda-ai-catalog-okf-api/) — The Catalog.okf API from Fodda (PSFK), for catalog.okf.
+- [Fodda (PSFK) Experts API](https://apis.io/apis/fodda-ai/fodda-ai-experts-api/) — The Experts API from Fodda (PSFK), for experts.
+- [Fodda (PSFK) Intelligence API](https://apis.io/apis/fodda-ai/fodda-ai-intelligence-api/) — The Intelligence API from Fodda (PSFK), for intelligence.
+- [Fodda (PSFK) Graph Slice API](https://apis.io/apis/fodda-ai/fodda-ai-graph-slice-api/) — The Graph Slice API from Fodda (PSFK), for graph slice.
+- [Fodda (PSFK) Graphs API](https://apis.io/apis/fodda-ai/fodda-ai-graphs-api/) — The Graphs API from Fodda (PSFK), for graphs.
 
 ### Published properties
 
@@ -115,46 +119,85 @@ Model Context Protocol servers that expose the API to agents.
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Fodda Ai Agentic Access](https://apis.io/agentic-access/fodda-ai/fodda-ai-agentic-access/)
+- [Fodda (PSFK) Agentic Access](https://apis.io/agentic-access/fodda-ai/fodda-ai-agentic-access/)
 
-#### JSON-LD (1)
+#### JSON Schema (3)
+
+The data models the API reads and writes.
+
+- [ApiResponse](https://apis.io/schemas/fodda-ai/fodda-ai-api-response/)
+- [ApiResponse_2](https://apis.io/schemas/fodda-ai/fodda-ai-api-response-2/)
+- [Graph](https://apis.io/schemas/fodda-ai/fodda-ai-graph/)
+
+#### JSON-LD (2)
 
 Linked-data contexts for the provider's vocabulary.
 
+- [Fodda Ai Context](https://apis.io/jsonld/fodda-ai/fodda-ai-context/)
 - [Fodda Ai Retail Graph Slice Context](https://apis.io/jsonld/fodda-ai/fodda-ai-retail-graph-slice/)
 
-#### Overlays (1)
+#### Overlays (18)
 
 OpenAPI overlays, including conversational phrasing for each operation.
 
-- [Fodda Ai Tags Overlay](https://apis.io/overlays/fodda-ai/fodda-ai-tags-overlay/)
+- [Fodda (PSFK) Accounts Api Phrasing Overlay](https://apis.io/overlays/fodda-ai/fodda-ai-accounts-api-phrasing-overlay/)
+- [Fodda (PSFK) Admin Api Phrasing Overlay](https://apis.io/overlays/fodda-ai/fodda-ai-admin-api-phrasing-overlay/)
+- [Fodda (PSFK) Analysts Api Phrasing Overlay](https://apis.io/overlays/fodda-ai/fodda-ai-analysts-api-phrasing-overlay/)
+- [Fodda (PSFK) Brand Intelligence Api Phrasing Overlay](https://apis.io/overlays/fodda-ai/fodda-ai-brand-intelligence-api-phrasing-overlay/)
+- [Fodda (PSFK) Context Api Phrasing Overlay](https://apis.io/overlays/fodda-ai/fodda-ai-context-api-phrasing-overlay/)
+- [Fodda (PSFK) Copilot Api Phrasing Overlay](https://apis.io/overlays/fodda-ai/fodda-ai-copilot-api-phrasing-overlay/)
+- [Fodda (PSFK) Graph Slice Api Phrasing Overlay](https://apis.io/overlays/fodda-ai/fodda-ai-graph-slice-api-phrasing-overlay/)
+- [Fodda (PSFK) Graphs Api Phrasing Overlay](https://apis.io/overlays/fodda-ai/fodda-ai-graphs-api-phrasing-overlay/)
+- [Fodda (PSFK) Health Api Phrasing Overlay](https://apis.io/overlays/fodda-ai/fodda-ai-health-api-phrasing-overlay/)
+- [Fodda (PSFK) Log Api Phrasing Overlay](https://apis.io/overlays/fodda-ai/fodda-ai-log-api-phrasing-overlay/)
+- [Fodda (PSFK) Offerings Api Phrasing Overlay](https://apis.io/overlays/fodda-ai/fodda-ai-offerings-api-phrasing-overlay/)
+- [Fodda (PSFK) Psfk Api Phrasing Overlay](https://apis.io/overlays/fodda-ai/fodda-ai-psfk-api-phrasing-overlay/)
+- [Fodda (PSFK) Research Api Phrasing Overlay](https://apis.io/overlays/fodda-ai/fodda-ai-research-api-phrasing-overlay/)
+- [Fodda (PSFK) Search Api Phrasing Overlay](https://apis.io/overlays/fodda-ai/fodda-ai-search-api-phrasing-overlay/)
+- [Fodda (PSFK) Sources Api Phrasing Overlay](https://apis.io/overlays/fodda-ai/fodda-ai-sources-api-phrasing-overlay/)
+- [Fodda (PSFK) Spt Api Phrasing Overlay](https://apis.io/overlays/fodda-ai/fodda-ai-spt-api-phrasing-overlay/)
+- [Fodda (PSFK) Tags Overlay](https://apis.io/overlays/fodda-ai/fodda-ai-tags-overlay/)
+- [Fodda (PSFK) User Api Phrasing Overlay](https://apis.io/overlays/fodda-ai/fodda-ai-user-api-phrasing-overlay/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Fodda (PSFK) API Rules](https://apis.io/rules/fodda-ai/fodda-ai-rules/)
 
 #### Security (4)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Fodda Ai Authentication](https://apis.io/security/fodda-ai/fodda-ai-authentication/)
-- [Fodda Ai Domain Security](https://apis.io/security/fodda-ai/fodda-ai-domain-security/)
-- [Fodda Ai Trust Center](https://apis.io/security/fodda-ai/fodda-ai-trust-center/)
-- [Fodda Ai Vulnerability Disclosure](https://apis.io/security/fodda-ai/fodda-ai-vulnerability-disclosure/)
+- [Fodda (PSFK) Authentication](https://apis.io/security/fodda-ai/fodda-ai-authentication/)
+- [Fodda (PSFK) Domain Security](https://apis.io/security/fodda-ai/fodda-ai-domain-security/)
+- [Fodda (PSFK) Trust Center](https://apis.io/security/fodda-ai/fodda-ai-trust-center/)
+- [Fodda (PSFK) Vulnerability Disclosure](https://apis.io/security/fodda-ai/fodda-ai-vulnerability-disclosure/)
 
 #### OAuth scopes (1)
 
 The permissions the API asks for.
 
-- [Fodda Ai Scopes](https://apis.io/scopes/fodda-ai/fodda-ai-scopes/)
+- [Fodda (PSFK) Scopes](https://apis.io/scopes/fodda-ai/fodda-ai-scopes/)
 
-#### Plans and pricing (1)
+#### Plans and pricing (2)
 
 Published plans, tiers and prices.
 
-- [Fodda Ai Plans Pricing](https://apis.io/plans/fodda-ai/fodda-ai-plans-pricing/)
+- [Fodda (PSFK) Plans Pricing](https://apis.io/plans/fodda-ai/fodda-ai-plans-pricing/)
+- [Fodda (PSFK) Price Estimates](https://apis.io/plans/fodda-ai/fodda-ai-price-estimates/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Fodda Ai Rate Limits](https://apis.io/rate-limits/fodda-ai/fodda-ai-rate-limits/)
+- [Fodda (PSFK) Rate Limits](https://apis.io/rate-limits/fodda-ai/fodda-ai-rate-limits/)
+
+#### FinOps (1)
+
+What the API costs to run, by operation.
+
+- [Fodda (PSFK) Finops](https://apis.io/finops/fodda-ai/fodda-ai-finops/)
 
 ## Where to find this API
 
@@ -175,18 +218,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 67.1** — exemplar · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 70.6** — exemplar · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 85.0 |
-| Contract quality | 60.1 |
-| Contract governance | 18.2 |
-| Operational transparency | 39.5 |
+| Contract quality | 66.3 |
+| Contract governance | 31.8 |
+| Operational transparency | 35.7 |
 | Developer ergonomics | 71.4 |
-| Access clarity | 92.1 |
+| Access clarity | 95.7 |
 
-**Agent readiness 53.9** — agent-ready (gated down from agent-native)
+**Agent readiness 59.0** — agent-ready (gated down from agent-native)
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -199,18 +242,23 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Error Semantics | documented (partial credit) |
 | OpenAPI Examples | partial |
 | Rate Limit Signal | documented (partial credit) |
-| Event Surface Described | yes |
+| Event Surface Described | verified |
 | Agent Skills | yes |
 | Well Known Catalog | yes |
 | Consent Identity | — |
 | Agent Card | conformant |
 | Dry Run Mode | — |
 | Delegated Identity | served (partial credit) |
-| Protected Resource Metadata | documented (partial credit) |
-| Dynamic Client Registration | — |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | yes |
 | Agentic Commerce | — |
 | Pagination Ratio | — |
 | Operation Distinctiveness | — |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | served (partial credit) |
 
 **Regulatory alignment 48.2** — Payments
 
